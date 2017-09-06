@@ -45,26 +45,26 @@ Detailed description please refer to: [here](https://developer.android.com/refer
 		
 And a demo for this api's application:
 		
-   `` NetworkRequest.Builder builder;``
-   ``builder = new  NetworkRequest.Builder();``
-   ``// Clear all capability.``
-   ``builder.removeCapability(NetworkCapabilities.NET_CAPABILITY_NOT_VPN);``
-   ``builder.removeCapability(NetworkCapabilities.NET_CAPABILITY_NOT_RESTRICTED);``
-   ``builder.removeCapability(NetworkCapabilities.NET_CAPABILITY_TRUSTED);``
+   `` NetworkRequest.Builder builder;``  <br/>
+   ``builder = new  NetworkRequest.Builder();``  <br/>
+   ``// Clear all capability.``  <br/>
+   ``builder.removeCapability(NetworkCapabilities.NET_CAPABILITY_NOT_VPN);``  <br/>
+   ``builder.removeCapability(NetworkCapabilities.NET_CAPABILITY_NOT_RESTRICTED);``  <br/>
+   ``builder.removeCapability(NetworkCapabilities.NET_CAPABILITY_TRUSTED);`` <br/>
     
-   ``builder.addTransportType(NetworkCapabilities.TRANSPORT_CELLULAR);``
-   ``CMgr.registerNetworkCallback(builder.build(), new ConnectivityManager.NetworkCallback(){``
-        ``@Override``
-        ``public void onAvailable(Network network) {``
-	   ``// this network is on available``
-	   ``...........``
-        ``}``
-         ``@Override``
-        ``public void  onLost(Network network) {``
-            ``// this network is on lost``
-               ``......``
-        ``}``
-   ``});``
+   ``builder.addTransportType(NetworkCapabilities.TRANSPORT_CELLULAR);`` <br/>
+   ``CMgr.registerNetworkCallback(builder.build(), new ConnectivityManager.NetworkCallback(){`` <br/>
+        ``@Override``  <br/>
+        ``public void onAvailable(Network network) {`` <br/>
+	   ``// this network is on available``  <br/>
+	   ``...........``  <br/>
+        ``}``   <br/>
+         ``@Override``  <br/>
+        ``public void  onLost(Network network) {`` <br/>
+            ``// this network is on lost``  <br/>
+               ``......`` <br/>
+        ``}``  <br/>
+   ``});`` <br/>
 
 These two API are the key point to finished Android M Multi-networking App.						
 
